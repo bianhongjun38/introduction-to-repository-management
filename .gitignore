@@ -30,3 +30,4 @@ local_settings.py
 # OS files
 .DS_Store
 Thumbs.db
+# Note: main is protected by the 'Protect main' ruleset; changes go through pull requests.
